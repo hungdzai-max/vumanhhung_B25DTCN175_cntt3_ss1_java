@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Tính tuổi của sách trong thư viện</h1>
+    <script>
+        const nameBook = prompt("Tên sách:");
+        const publication = prompt("Năm xuất bản:");
+
+        const year = new Date().getFullYear();
+        const bookAge = year - publication;
+
+        console.log("Sách:",nameBook);
+        console.log("Năm xuất bản:",publication);
+        console.log("Tuổi của sách:" ,bookAge);
+        
+        
+
+        
+    </script>
+</body>
+</html>
